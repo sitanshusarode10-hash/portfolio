@@ -1,0 +1,75 @@
+/* Projects.css */
+.projects {
+  padding: var(--section-padding);
+}
+
+.projects__container {
+  max-width: var(--container-max);
+  margin: 0 auto;
+}
+
+/* Filter tabs */
+.projects__filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  justify-content: center;
+  margin-bottom: 3rem;
+}
+
+.projects__filter-btn {
+  padding: 0.5rem 1.2rem;
+  border-radius: 50px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  color: var(--text-secondary);
+  transition: all var(--transition-base);
+}
+
+.projects__filter-btn:hover {
+  border-color: var(--color-border-hover);
+  color: var(--text-primary);
+}
+
+.projects__filter-btn.active {
+  background: var(--gradient-primary);
+  border-color: transparent;
+  color: #fff;
+  box-shadow: var(--shadow-button);
+}
+
+/* Grid */
+.projects__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: 1.75rem;
+}
+
+/* Empty state */
+.projects__empty {
+  text-align: center;
+  padding: 4rem;
+  color: var(--text-muted);
+  font-size: 1rem;
+  grid-column: 1 / -1;
+}
+
+/* CTA */
+.projects__cta {
+  text-align: center;
+  margin-top: 3rem;
+}
+
+.projects__cta p {
+  color: var(--text-secondary);
+  margin-bottom: 1rem;
+  font-size: 0.95rem;
+}
+
+@media (max-width: 600px) {
+  .projects__grid {
+    grid-template-columns: 1fr;
+  }
+}
