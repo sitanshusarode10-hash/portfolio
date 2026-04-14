@@ -17,8 +17,8 @@ export const personalInfo = {
   ],
 
   // ── CONTACT — update these ──────────────────────────────────
-  email: "sitanshu.sarode@email.com",          // ← PLACEHOLDER
-  phone: "+91 98765 43210",                     // ← PLACEHOLDER
+  email: "sitanshu.sarode10@email.com",          // ← PLACEHOLDER
+  phone: "+91 8657802539",                     // ← PLACEHOLDER
   location: "Pune, Maharashtra, India",          // ← PLACEHOLDER
 
   // ── SOCIAL LINKS — update these ────────────────────────────
@@ -121,10 +121,10 @@ export const projects = [
 
 // ── NAVBAR LINKS ─────────────────────────────────────────────
 export const navLinks = [
-  { label: "Home",     href: "#hero" },
-  { label: "About",    href: "#about" },
-  { label: "Skills",   href: "#skills" },
+  { label: "Home", href: "#hero" },
+  { label: "About", href: "#about" },
+  { label: "Skills", href: "#skills" },
   { label: "Projects", href: "#projects" },
-  { label: "Resume",   href: "#resume" },
-  { label: "Contact",  href: "#contact" },
+  { label: "Resume", href: "#resume" },
+  { label: "Contact", href: "#contact" },
 ];

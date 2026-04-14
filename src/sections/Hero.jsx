@@ -160,7 +160,7 @@ export default function Hero() {
         style={{ x: avatarX, y: avatarY }}
       >
         <img
-          src="/hero-avatar.png"
+          src={`${import.meta.env.BASE_URL}hero-avatar.png`}
           alt="Sitanshu 3D Avatar"
           className="hero__avatar-img"
           draggable={false}
